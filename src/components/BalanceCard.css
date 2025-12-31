@@ -1,0 +1,86 @@
+.balance-card {
+  --background: linear-gradient(135deg, #1a365d 0%, #2c5282 100%);
+  margin: 16px;
+  border-radius: 16px;
+}
+
+.balance-card ion-card-content {
+  color: white;
+}
+
+.balance-main {
+  text-align: center;
+  padding: 20px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  margin-bottom: 16px;
+}
+
+.balance-label {
+  display: block;
+  font-size: 14px;
+  opacity: 0.8;
+  margin-bottom: 8px;
+}
+
+.balance-amount {
+  display: block;
+  font-size: 36px;
+  font-weight: 700;
+}
+
+.balance-amount.positive {
+  color: #68d391;
+}
+
+.balance-amount.negative {
+  color: #fc8181;
+}
+
+.balance-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.balance-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+}
+
+.balance-icon.income {
+  background: rgba(104, 211, 145, 0.2);
+  color: #68d391;
+}
+
+.balance-icon.expense {
+  background: rgba(252, 129, 129, 0.2);
+  color: #fc8181;
+}
+
+.balance-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.balance-item-label {
+  font-size: 12px;
+  opacity: 0.8;
+}
+
+.balance-item-amount {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.balance-item-amount.income {
+  color: #68d391;
+}
+
+.balance-item-amount.expense {
+  color: #fc8181;
+}

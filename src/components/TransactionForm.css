@@ -1,0 +1,62 @@
+.transaction-form {
+  padding: 16px;
+}
+
+.type-segment {
+  margin-bottom: 20px;
+  --background: var(--ion-color-light);
+  border-radius: 8px;
+}
+
+.type-segment ion-segment-button {
+  --indicator-color: var(--ion-color-primary);
+  --color-checked: var(--ion-color-primary);
+  font-weight: 600;
+}
+
+.form-item {
+  --background: var(--ion-color-light);
+  --border-radius: 8px;
+  margin-bottom: 12px;
+  --padding-start: 16px;
+  --padding-end: 16px;
+}
+
+.form-item ion-label[position="stacked"] {
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.amount-input {
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.date-item h2 {
+  font-weight: 500;
+}
+
+.date-item p {
+  color: var(--ion-color-medium);
+  font-size: 12px;
+}
+
+.form-buttons {
+  display: flex;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.form-buttons ion-button {
+  flex: 1;
+}
+
+.income-button {
+  --background: #10b981;
+  --background-hover: #059669;
+}
+
+.expense-button {
+  --background: #ef4444;
+  --background-hover: #dc2626;
+}
